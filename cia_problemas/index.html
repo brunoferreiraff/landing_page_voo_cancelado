@@ -27,8 +27,8 @@ src="https://www.facebook.com/tr?id=291214425669777&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Indenização: Voo Cancelado sem Aviso, Atraso de +4h ou Mala Extraviada — Indenizei</title>
-<meta name="description" content="Voo cancelado que você descobriu no aeroporto, atraso de mais de 4 horas, conexão perdida por culpa da companhia, overbooking ou mala extraviada? Análise jurídica gratuita. Você só paga se receber.">
+<title>Voo Atrasado +4h ou Conexão Perdida? Indenização por Atraso de Voo — Indenizei</title>
+<meta name="description" content="Seu voo atrasou mais de 4 horas ou o atraso te fez perder a conexão? Você pode ter direito a uma indenização. Análise jurídica gratuita em até 1 hora — você só paga se receber.">
 <link rel="icon" type="image/png" href="/cia_problemas/assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -190,9 +190,9 @@ src="https://www.facebook.com/tr?id=291214425669777&ev=PageView&noscript=1"
     .hero__content{min-height:0;max-width:none;margin:0;padding:0;}
     .hero__form{max-width:none;margin:0;}
   }
-  .hero__eyebrow{margin-bottom:16px;}
-  .hero h1{font-size:clamp(30px,8.4vw,46px);font-weight:800;color:var(--white);max-width:600px;}
-  .hero h1 .hl{color:var(--brand-yellow);}
+  .hero__eyebrow{margin-bottom:16px;align-self:flex-start;background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:var(--white);}
+  .hero h1{font-size:clamp(28px,7.8vw,44px);font-weight:800;color:var(--white);max-width:600px;}
+  .hero .hl{color:var(--brand-yellow);}
   .hero__sub{margin-top:24px;font-size:16px;line-height:1.55;color:rgba(255,255,255,.95);max-width:520px;}
   @media(min-width:480px){.hero__sub{font-size:17px;}}
   .hero__actions{margin-top:28px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;}
@@ -201,11 +201,10 @@ src="https://www.facebook.com/tr?id=291214425669777&ev=PageView&noscript=1"
   .stars{color:var(--brand-yellow);font-size:15px;letter-spacing:1px;}
   .criteria-note{margin-top:14px;font-size:13.5px;color:rgba(255,255,255,.88);}
   .criteria-note--strong{margin-top:20px;font-size:13.5px;font-weight:700;color:var(--white);}
-  .hero-lead{display:block;}
-  .hero-bullets{list-style:none;margin:16px 0 20px;padding:0;display:flex;flex-direction:column;gap:12px;font-size:clamp(17px,4.6vw,24px);font-weight:700;}
-  .hero-bullets li{display:flex;align-items:center;gap:8px;}
+  .hero-bullets{list-style:none;margin:22px 0 20px;padding:0;display:flex;flex-direction:column;gap:12px;font-size:clamp(17px,4.4vw,21px);font-weight:700;line-height:1.3;}
+  .hero-bullets li{display:flex;align-items:baseline;gap:8px;}
   .hero-bullets li::before{content:'✓';color:var(--brand-yellow);font-weight:800;flex:none;}
-  .hero-cta{display:block;margin-top:0;font-size:clamp(13px,4vw,21px);line-height:1.25;text-wrap:balance;}
+  .hero-cta{display:block;margin-top:0;font-size:clamp(17px,4.6vw,22px);font-weight:800;line-height:1.25;color:var(--white);text-wrap:balance;}
   .hero__link{font-size:13.5px;font-weight:700;color:var(--brand-yellow);text-decoration:underline;text-underline-offset:3px;}
   .icon--check{background:var(--green-light);color:var(--green);}
   .card__cond{display:block;font-weight:500;font-size:13px;color:var(--slate-light);margin-top:6px;line-height:1.4;}
@@ -301,7 +300,9 @@ src="https://www.facebook.com/tr?id=291214425669777&ev=PageView&noscript=1"
   .scenario-panel--good li::before{content:'✓';position:absolute;left:0;color:var(--green);font-weight:700;}
 
   /* Case studies */
-  .case-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+  .case-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;}
+  .case-card__body{flex:1;display:flex;flex-direction:column;}
+  .case-card__foot{margin-top:auto;}
   .case-card__top{
     height:110px;background:linear-gradient(135deg,var(--sky-light),#fff);
     display:flex;align-items:center;justify-content:center;position:relative;
@@ -449,7 +450,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <header class="sticky-bar">
     <div class="sticky-bar__inner">
       <div class="brand"><img src="/cia_problemas/assets/logo.png" alt="Indenizei" class="brand-logo"></div>
-      <div class="sticky-bar__offer">Cancelamento descoberto no aeroporto, atraso de +4h, conexão perdida, overbooking ou mala extraviada? Análise gratuita.</div>
+      <div class="sticky-bar__offer">Seu voo atrasou mais de 4h ou você perdeu a conexão? Análise gratuita em até 1 hora.</div>
       <a href="#form-contato" class="btn btn-primary btn-small">Verificar se tenho direito</a>
     </div>
   </header>
@@ -460,19 +461,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <div class="container hero__grid">
       <div class="hero__content">
-        <h1>
-          <span class="hero-lead">Se seu voo foi</span>
-          <ul class="hero-bullets">
-            <li>Cancelado sem aviso prévio</li>
-            <li>Atrasou mais de 4 horas</li>
-            <li>Atrasou e você perdeu a conexão</li>
-          </ul>
-          <span class="hero-cta">Você pode ter direito a uma <span class="hl">indenização!</span></span>
-        </h1>
-        <p class="hero__sub">A Indenizei te ajuda a conseguir uma indenização pelo seu problema com a companhia aérea. Só pague se ganhar.</p>
+        <span class="eyebrow hero__eyebrow">Atraso de voo +4h · Conexão perdida</span>
+        <h1>Seu voo atrasou e isso te fez perder a sua <span class="hl">conexão?</span></h1>
+        <ul class="hero-bullets">
+          <li>Seu voo atrasou mais de 4 horas</li>
+          <li>Você perdeu a conexão por causa do atraso</li>
+        </ul>
+        <p class="hero-cta">Você pode ter direito a uma <span class="hl">indenização!</span></p>
+        <p class="hero__sub">A Indenizei te ajuda a conseguir uma indenização pelo atraso do seu voo. Só pague se ganhar.</p>
         <p class="criteria-note criteria-note--strong">⏱ Avaliamos seu caso em até 1 hora.</p>
         <div class="hero__actions">
-          <a href="#casos" class="hero__link">Ver casos reais que já geraram indenização →</a>
+          <a href="#casos" class="hero__link">Ver atrasos que já viraram indenização →</a>
         </div>
         <div class="hero__trust">
           <span class="stars">★★★★★</span>
@@ -490,7 +489,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <span class="badge badge--green">R$ 18.000,00</span>
           </div>
           <div id="form-default" style="margin-top:6px;">
-            <h3>Descubra se você tem direito a uma indenização</h3>
+            <h3>Descubra se o atraso do seu voo dá direito a indenização</h3>
             <form id="lead-form" novalidate>
               <div class="field" id="field-nome">
                 <label for="nome">Nome</label>
@@ -528,17 +527,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section class="problems" id="casos-que-atendemos">
     <div class="container">
       <div class="section-head reveal">
-        <span class="eyebrow tag-blue">Nosso recorte de atuação</span>
-        <h2>Atendemos estes 6 casos — e é neles que a chance é alta</h2>
-        <p>Cada caso tem uma condição específica. Se o seu se encaixa em uma destas situações, vale fazer a análise gratuita.</p>
+        <span class="eyebrow tag-blue">Quando o atraso dá direito</span>
+        <h2>Atraso longo ou conexão perdida: é nesses casos que a chance é alta</h2>
+        <p>Se alguma destas situações aconteceu com você, vale fazer a análise gratuita.</p>
       </div>
       <div class="grid grid--3">
-        <div class="card reveal"><div class="icon icon--check">✓</div><p>Seu voo foi cancelado sem aviso prévio?<span class="card__cond">Você só descobriu o cancelamento quando chegou ao aeroporto</span></p></div>
         <div class="card reveal"><div class="icon icon--check">✓</div><p>Seu voo atrasou mais de 4 horas?<span class="card__cond">O atraso para você chegar ao destino passou de 4 horas</span></p></div>
-        <div class="card reveal"><div class="icon icon--check">✓</div><p>Você perdeu a conexão por atraso da companhia?<span class="card__cond">Você chegou atrasado do primeiro trecho e perdeu o voo seguinte</span></p></div>
-        <div class="card reveal"><div class="icon icon--check">✓</div><p>Sua mala foi extraviada?<span class="card__cond">Bagagem perdida, danificada ou devolvida com atraso</span></p></div>
-        <div class="card reveal"><div class="icon icon--check">✓</div><p>Você foi impedido de embarcar por overbooking com mais de 4 horas de atraso?<span class="card__cond">Você foi impedido de embarcar em voo vendido além da capacidade</span></p></div>
-        <div class="card reveal"><div class="icon icon--check">✓</div><p>Seu voo foi alterado com aviso de até 3 dias?<span class="card__cond">Ou quando você só soube da alteração no próprio aeroporto</span></p></div>
+        <div class="card reveal"><div class="icon icon--check">✓</div><p>O atraso te fez perder a conexão?<span class="card__cond">O primeiro voo atrasou, você não chegou a tempo e perdeu o voo seguinte</span></p></div>
+        <div class="card reveal"><div class="icon icon--check">✓</div><p>Passou horas no aeroporto ou a noite esperando outro voo?<span class="card__cond">Depois do atraso, a companhia só te colocou em outro voo horas depois, ou no dia seguinte</span></p></div>
       </div>
     </div>
   </section>
@@ -556,12 +552,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="scenario-panel__icon">✓</div>
           <h3 style="color:var(--green);">Casos que atendemos</h3>
           <ul>
-            <li>Cancelamento que você descobriu só no aeroporto</li>
             <li>Atraso de mais de 4 horas para chegar ao destino</li>
-            <li>Conexão perdida por atraso ou cancelamento da companhia</li>
-            <li>Mala extraviada, danificada ou devolvida com atraso</li>
-            <li>Overbooking com mais de 4 horas de atraso</li>
-            <li>Alteração de voo avisada em até 3 dias antes — ou descoberta no aeroporto</li>
+            <li>Conexão perdida porque o voo anterior atrasou</li>
+            <li>Remanejamento para outro voo que te fez chegar mais de 4 horas depois do previsto</li>
+            <li>Noite no aeroporto ou em hotel por causa do atraso</li>
           </ul>
         </div>
         <div class="scenario-panel scenario-panel--bad reveal">
@@ -569,9 +563,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h3 style="color:var(--red);">Casos que não atendemos</h3>
           <ul>
             <li>Atraso de menos de 4 horas</li>
-            <li>Cancelamento comunicado pela companhia com antecedência</li>
-            <li>Alteração de horário avisada com mais de 3 dias</li>
             <li>Conexão perdida por motivo não causado pela companhia</li>
+            <li>Mudança de horário avisada com mais de 3 dias de antecedência</li>
             <li>Remarcação ou desistência pedida por você</li>
             <li>Pedido apenas de reembolso da passagem, sem indenização</li>
           </ul>
@@ -587,19 +580,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow tag-blue">Como funciona</span>
-        <h2>Do relato do problema até a indenização</h2>
+        <h2>Do atraso do seu voo até a indenização</h2>
         <p>Um processo jurídico de verdade, conduzido pelo nosso time do início ao fim — sem juridiquês e sem você precisar correr atrás sozinho.</p>
       </div>
       <div class="grid grid--3">
         <div class="card reveal">
           <div class="icon">1</div>
-          <h3>Conte o que aconteceu</h3>
-          <p>Preencha o formulário ou fale no WhatsApp. Leva 2 minutos e a análise é gratuita.</p>
+          <h3>Conte o que aconteceu com o seu voo</h3>
+          <p>Preencha o formulário ou fale no WhatsApp: qual era o voo, o horário previsto e a que horas você chegou. Leva 2 minutos e a análise é gratuita.</p>
         </div>
         <div class="card reveal">
           <div class="icon">2</div>
           <h3>Nosso time jurídico assume o caso</h3>
-          <p>Advogados especializados em direito do passageiro aéreo analisam seu direito e conduzem a negociação — ou a ação judicial, quando necessário.</p>
+          <p>Advogados especializados em direito do passageiro aéreo analisam o atraso e conduzem a negociação — ou a ação judicial, quando necessário.</p>
         </div>
         <div class="card reveal">
           <div class="icon">3</div>
@@ -615,25 +608,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <!-- ASPIRATIONAL TESTIMONIALS -->
-  <section class="testimonials">
+  <section class="testimonials" id="casos">
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow tag-green">Resultados de quem confiou</span>
-        <h2>Passageiros que já receberam sua indenização</h2>
+        <h2>Atrasos e conexões perdidas que já viraram indenização</h2>
       </div>
       <div class="grid grid--2">
-        <div class="testi-card reveal">
-          <div class="testi-card__top">
-            <div class="avatar">M</div>
-            <div>
-              <div class="testi-card__name">Marina S.</div>
-              <div class="testi-card__city">São Paulo, SP</div>
-            </div>
-          </div>
-          <div class="stars">★★★★★</div>
-          <p class="quote">"Meu voo foi cancelado 3 horas antes do embarque. O time da Indenizei cuidou de todo o processo jurídico e me manteve informada até o pagamento."</p>
-          <span class="amount-pill">Recebeu R$ 4.464,00 em 3 meses</span>
-        </div>
         <div class="testi-card reveal">
           <div class="testi-card__top">
             <div class="avatar">R</div>
@@ -646,6 +627,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p class="quote">"Perdi a conexão por atraso da companhia e achei que não tinha direito a nada. Precisou ir à Justiça, mas recebi minha indenização acompanhando tudo pelo WhatsApp."</p>
           <span class="amount-pill">Recebeu R$ 5.670,00 em 5 meses</span>
         </div>
+        <div class="case-card reveal">
+          <div class="case-card__top"><span class="sun"></span><span class="plane-icon">✈</span></div>
+          <div class="case-card__body">
+            <div class="case-card__tag">Perda de conexão</div>
+            <div class="case-card__title">Atraso no primeiro trecho causou perda de conexão internacional</div>
+            <div class="case-card__foot">
+              <span class="case-card__amount">R$ 7.380,00</span>
+              <span class="case-card__time">Resolvido em 5 meses</span>
+            </div>
+          </div>
+        </div>
       </div>
       <p class="testi-disclaimer">Resultados variam conforme as circunstâncias de cada caso.</p>
     </div>
@@ -657,9 +649,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section class="scenarios">
     <div class="container">
       <div class="section-head reveal">
-        <span class="eyebrow tag-blue">Cancelamento de voo · Direitos do consumidor</span>
+        <span class="eyebrow tag-blue">Atraso de voo · Direitos do passageiro</span>
         <h2>Com ou sem ajuda, a diferença é o quanto você recebe</h2>
-        <p>Muitos passageiros deixam dinheiro na mesa por não saberem como cobrar a indenização correta da companhia aérea.</p>
+        <p>Muitos passageiros que enfrentaram atraso ou perderam a conexão deixam dinheiro na mesa por não saberem como cobrar a indenização correta da companhia aérea.</p>
       </div>
       <div class="grid grid--2 compare">
         <div class="scenario-panel scenario-panel--bad reveal">
@@ -667,7 +659,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h3 style="color:var(--red);">Sem representação jurídica</h3>
           <ul>
             <li>Você negocia sozinho, sem saber o que a lei realmente garante</li>
-            <li>Recebe apenas vouchers ou milhas de valor reduzido</li>
+            <li>Aceita voucher de lanche ou milhas achando que é tudo a que tem direito</li>
             <li>Não sabe quando vale a pena acionar a Justiça</li>
             <li>Desiste no meio do processo por falta de tempo</li>
           </ul>
@@ -686,60 +678,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <!-- SOFT SELL CASE STUDY -->
-  <section class="cases" id="casos">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow tag-green">Indenização voo cancelado · Casos reais</span>
-        <h2>Situações parecidas que já geraram indenização</h2>
-      </div>
-      <div class="grid grid--3">
-        <div class="case-card reveal">
-          <div class="case-card__top"><span class="sun"></span><span class="plane-icon">✈</span></div>
-          <div class="case-card__body">
-            <div class="case-card__tag">Voo cancelado</div>
-            <div class="case-card__title">Cancelamento 3h antes do embarque, sem opção de reacomodação imediata</div>
-            <div class="case-card__foot">
-              <span class="case-card__amount">R$ 4.500,00</span>
-              <span class="case-card__time">Resolvido em 3 meses</span>
-            </div>
-          </div>
-        </div>
-        <div class="case-card reveal">
-          <div class="case-card__top"><span class="sun"></span><span class="plane-icon">✈</span></div>
-          <div class="case-card__body">
-            <div class="case-card__tag">Perda de conexão</div>
-            <div class="case-card__title">Atraso no primeiro trecho causou perda de conexão internacional</div>
-            <div class="case-card__foot">
-              <span class="case-card__amount">R$ 7.380,00</span>
-              <span class="case-card__time">Resolvido em 5 meses</span>
-            </div>
-          </div>
-        </div>
-        <div class="case-card reveal">
-          <div class="case-card__top"><span class="sun"></span><span class="plane-icon">✈</span></div>
-          <div class="case-card__body">
-            <div class="case-card__tag">Mala extraviada</div>
-            <div class="case-card__title">Bagagem extraviada por 5 dias durante viagem a trabalho</div>
-            <div class="case-card__foot">
-              <span class="case-card__amount">R$ 3.240,00</span>
-              <span class="case-card__time">Resolvido em 2 meses</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- CLOSING -->
   <section class="closing">
     <div class="container" style="max-width:720px;text-align:center;">
       <div class="reveal">
-        <span class="eyebrow" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff;">Atuamos em 6 casos específicos</span>
-        <h2 style="margin-top:14px;">Isso aconteceu com você? Então vale fazer a análise.</h2>
-        <p style="margin:14px auto 0;max-width:480px;">Preencha seus dados. Se o seu caso estiver no nosso recorte, nosso time jurídico entra em contato pelo WhatsApp para analisar — sem custo.</p>
+        <span class="eyebrow" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff;">Atraso de voo +4h · Conexão perdida</span>
+        <h2 style="margin-top:14px;">Seu voo atrasou e você perdeu a conexão? Então vale fazer a análise.</h2>
+        <p style="margin:14px auto 0;max-width:480px;">Preencha seus dados. Se o atraso do seu voo estiver no nosso recorte, nosso time jurídico entra em contato pelo WhatsApp para analisar — sem custo.</p>
         <ul class="closing__points" style="align-items:center;margin:22px auto 0;display:inline-flex;flex-direction:column;">
-          <li>Cancelamento descoberto no aeroporto, atraso ou overbooking de +4h, conexão perdida, mala extraviada ou alteração avisada em até 3 dias</li>
+          <li>Atraso de mais de 4 horas ou conexão perdida por atraso da companhia</li>
           <li>Análise 100% gratuita e sem compromisso</li>
           <li>Avaliamos seu caso em até 1 hora</li>
           <li>Você só paga se ganhar — se não conseguirmos a indenização, você não paga nada</li>
@@ -761,11 +708,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="footer__cols">
           <div>
-            <a href="#casos-que-atendemos">Voo cancelado sem aviso</a>
             <a href="#casos-que-atendemos">Voo atrasado +4h</a>
             <a href="#casos-que-atendemos">Perda de conexão</a>
-            <a href="#casos-que-atendemos">Overbooking +4h</a>
-            <a href="#casos-que-atendemos">Mala extraviada</a>
+            <a href="#escopo">O que não atendemos</a>
+            <a href="#casos">Casos reais</a>
           </div>
           <div>
             <a href="#">Quem somos</a>
@@ -806,7 +752,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </svg>
         </div>
         <h3 id="wa-modal-title">Fale agora com o time jurídico</h3>
-        <p class="form-card__sub">Preencha seus dados e nosso time te chama no WhatsApp para analisar o seu caso, sem custo.</p>
+        <p class="form-card__sub">Preencha seus dados e nosso time te chama no WhatsApp para analisar o atraso do seu voo, sem custo.</p>
         <form id="wa-lead-form" novalidate>
           <div class="field" id="wa-field-nome">
             <label for="wa-nome">Nome</label>
