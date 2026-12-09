@@ -214,7 +214,7 @@ src="https://www.facebook.com/tr?id=291214425669777&ev=PageView&noscript=1"
   .hero-bullets{list-style:none;margin:16px 0 20px;padding:0;display:flex;flex-direction:column;gap:12px;font-size:clamp(17px,4.6vw,24px);font-weight:700;}
   .hero-bullets li{display:flex;align-items:center;gap:8px;}
   .hero-bullets li::before{content:'✓';color:var(--brand-yellow);font-weight:800;flex:none;}
-  .hero-cta{display:block;margin-top:0;font-size:clamp(13px,4vw,21px);line-height:1.25;text-wrap:balance;}
+  .hero-cta{display:block;margin-top:16px;font-weight:700;font-size:clamp(17px,4.6vw,24px);line-height:1.25;text-wrap:balance;}
   .hero__link{font-size:13.5px;font-weight:700;color:var(--brand-yellow);text-decoration:underline;text-underline-offset:3px;}
   .icon--check{background:var(--green-light);color:var(--green);}
   .card__cond{display:block;font-weight:500;font-size:13px;color:var(--slate-light);margin-top:6px;line-height:1.4;}
@@ -341,6 +341,7 @@ src="https://www.facebook.com/tr?id=291214425669777&ev=PageView&noscript=1"
   .form-card{scroll-margin-top:84px;background:var(--white);border-radius:16px;padding:22px;color:var(--slate);box-shadow:0 25px 50px rgba(3,15,40,.35);}
   @media(min-width:480px){.form-card{padding:28px;}}
   .form-card h3{font-size:17px;color:var(--brand-blue-deep);margin-bottom:18px;}
+  #form-default h3{text-align:center;}
   @media(min-width:480px){.form-card h3{font-size:18px;}}
   .form-card__sub{font-size:13px;color:var(--sky);margin-top:6px;margin-bottom:18px;}
   @media(min-width:480px){.form-card__sub{font-size:13.5px;margin-bottom:20px;}}
@@ -470,15 +471,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container hero__grid">
       <div class="hero__content">
         <h1>
-          <span class="hero-lead">Se seu voo foi</span>
-          <ul class="hero-bullets">
-            <li>Cancelado sem aviso prévio</li>
-            <li>Atrasou mais de 4 horas</li>
-            <li>Atrasou e você perdeu a conexão</li>
-          </ul>
-          <span class="hero-cta">Você pode ter direito a uma <span class="hl">indenização!</span></span>
+          <span class="hero-lead">Seu voo atrasou?</span>
+          <span class="hero-cta">Você tem direito a uma <span class="hl">indenização</span></span>
         </h1>
-        <p class="hero__sub">A Indenizei te ajuda a conseguir uma indenização pelo seu problema com a companhia aérea. Só pague se ganhar.</p>
+        <p class="hero__sub">Se você sofreu um voo atrasado ou perdeu uma conexão, nós podemos te ajudar. Temos 92% de taxa de sucesso e você só paga se ganhar. Seu voo atrasou? Receba uma indenização. Fale agora com um especialista.</p>
         <p class="criteria-note criteria-note--strong">⏱ Avaliamos seu caso em até 1 hora.</p>
         <div class="hero__actions">
           <a href="#casos" class="hero__link">Ver casos reais que já geraram indenização →</a>
@@ -491,15 +487,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <div class="hero__form">
         <div class="form-card" id="form-contato">
-          <div class="pass__row" style="margin-bottom:12px;">
-            <span>ANÁLISE GRATUITA</span><span>Nº 0294-AX</span>
-          </div>
-          <div class="pass__status-row">
-            <span style="font-size:12.5px;color:var(--slate-light);">Indenização de até</span>
-            <span class="badge badge--green">R$ 18.000,00</span>
-          </div>
           <div id="form-default" style="margin-top:6px;">
-            <h3>Descubra se você tem direito a uma indenização</h3>
+            <h3>Voo atrasado?<br>Verifique se você tem direito a uma indenização agora.</h3>
             <form id="lead-form" novalidate>
               <div class="field" id="field-nome">
                 <label for="nome">Nome</label>
@@ -516,8 +505,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" autocomplete="tel">
                 <span class="field__error">Informe um telefone válido com DDD.</span>
               </div>
-              <button type="submit" class="btn btn-primary btn-block">Quero minha análise gratuita</button>
-              <p class="form-note">Sem compromisso. Você só paga se ganhar — se não conseguirmos a indenização, você não paga nada.</p>
+              <button type="submit" class="btn btn-primary btn-block">Analisar indenização</button>
             </form>
           </div>
 
@@ -538,7 +526,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container">
       <div class="section-head reveal">
         <h2>Esses são os casos que conseguimos uma indenização</h2>
-        <p>Cada caso tem uma condição específica. Se o seu se encaixa em uma destas situações, vale fazer a análise gratuita.</p>
+        <p>Cada caso tem uma condição específica. Se o seu é um destes, você pode ter direito. A análise é gratuita.</p>
       </div>
       <div class="grid grid--3">
         <div class="card reveal"><div class="icon icon--check">✓</div><p>Seu voo foi cancelado sem aviso prévio?<span class="card__cond">Você só descobriu o cancelamento quando chegou ao aeroporto</span></p></div>
@@ -558,8 +546,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow tag-blue">Como funciona</span>
-        <h2>Do relato do problema até a indenização</h2>
-        <p>Um processo jurídico de verdade, conduzido pelo nosso time do início ao fim — sem juridiquês e sem você precisar correr atrás sozinho.</p>
+        <h2>Como a Indenizei funciona?</h2>
+        <p>Recebemos o seu caso e entramos com os pedidos de indenização. Você não precisa se preocupar com nada. Acompanhamos o processo do início ao fim e mandamos atualizações mensais. Você só paga se ganhar e fica sabendo na hora o resultado do seu processo.</p>
       </div>
       <div class="grid grid--3">
         <div class="card reveal">
@@ -570,12 +558,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="card reveal">
           <div class="icon">2</div>
           <h3>Nosso time jurídico assume o caso</h3>
-          <p>Advogados especializados em direito do passageiro aéreo analisam seu direito e conduzem a negociação — ou a ação judicial, quando necessário.</p>
+          <p>Nosso time é especialista em direito do passageiro aéreo, com mais de 6 anos de know-how. Nós analisamos o seu caso e cuidamos de todo o processo. Você não precisa se preocupar com nada, só receber.</p>
         </div>
         <div class="card reveal">
           <div class="icon">3</div>
-          <h3>Você recebe — só paga se receber</h3>
-          <p>Acompanhamos seu caso até o pagamento. Cobramos honorários apenas sobre o valor recebido. Prazo médio: alguns meses, variando conforme o caso.</p>
+          <h3>Você recebe, e só paga se ganhar</h3>
+          <p>A gente acompanha o seu caso até o dinheiro cair na sua conta. Só cobramos honorários sobre o valor que você receber. Prazo médio: alguns meses, dependendo do caso.</p>
         </div>
       </div>
       <div class="how__cta reveal">
@@ -674,13 +662,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container" style="max-width:720px;text-align:center;">
       <div class="reveal">
         <span class="eyebrow" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff;">Atuamos em 6 casos específicos</span>
-        <h2 style="margin-top:14px;">Isso aconteceu com você? Então vale fazer a análise.</h2>
-        <p style="margin:14px auto 0;max-width:480px;">Preencha seus dados. Se o seu caso estiver no nosso recorte, nosso time jurídico entra em contato pelo WhatsApp para analisar — sem custo.</p>
+        <h2 style="margin-top:14px;">Isso aconteceu com você? Então você pode ter direito.</h2>
+        <p style="margin:14px auto 0;max-width:480px;">Preencha seus dados. Se o seu caso se encaixar, nosso time jurídico te chama no WhatsApp para analisar, sem custo.</p>
         <ul class="closing__points" style="align-items:center;margin:22px auto 0;display:inline-flex;flex-direction:column;">
           <li>Cancelamento descoberto no aeroporto, atraso ou overbooking de +4h, conexão perdida, mala extraviada ou alteração avisada em até 3 dias</li>
           <li>Análise 100% gratuita e sem compromisso</li>
           <li>Avaliamos seu caso em até 1 hora</li>
-          <li>Você só paga se ganhar — se não conseguirmos a indenização, você não paga nada</li>
+          <li>Você só paga se ganhar. Se a gente não conseguir, você não paga nada</li>
         </ul>
         <div style="margin-top:28px;">
           <a href="#form-contato" class="btn btn-primary">Ver se o meu caso se encaixa →</a>
@@ -695,7 +683,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="footer__top">
         <div class="footer__brand">
           <div class="brand"><img src="/cia_problemas/assets/logo.png" alt="Indenizei" class="brand-logo"></div>
-          <p style="margin-top:10px;font-size:13px;max-width:260px;">Time jurídico especializado em ajudar passageiros a receberem a indenização a que têm direito por problemas com voos.</p>
+          <p style="margin-top:10px;font-size:13px;max-width:260px;">Time jurídico especializado em direito do passageiro aéreo. Nós cobramos das companhias a indenização que você merece.</p>
         </div>
         <div class="footer__cols">
           <div>
@@ -761,7 +749,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <input type="tel" id="wa-telefone" name="wa-telefone" placeholder="(11) 99999-9999" autocomplete="tel">
             <span class="field__error">Informe um telefone válido com DDD.</span>
           </div>
-          <button type="submit" class="btn btn-primary btn-block">Falar com o time jurídico agora</button>
+          <button type="submit" class="btn btn-primary btn-block">Analisar indenização</button>
           <p class="form-note">Ao enviar, você concorda em ser contatado pelo WhatsApp sobre o seu caso.</p>
         </form>
       </div>
